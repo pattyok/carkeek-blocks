@@ -28,6 +28,7 @@ $html_after_excerpt  = CarkeekBlocks_Helpers::make_meta_fields( $data->addlConte
 
 <div class="ck-columns__item ck-custom-archive__item ck-modal-item <?php echo esc_attr( $post->name ); ?>" data-id="<?php echo esc_attr( $item_id ); ?>" >
 	<a href="javascript:;"
+	role="button"
 	class="ck-modal-item-image"
 	id="title-<?php echo esc_attr( $item_id ); ?>"
 	aria-controls="modal-name-<?php echo esc_attr( $item_id ); ?>"
