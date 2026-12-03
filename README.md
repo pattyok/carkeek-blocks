@@ -14,6 +14,13 @@ Will build and watch files.
 `npm run build`
 Makes a production ready bundle
 
+## Sample page
+`samples/carkeek-blocks.html` holds a page with every content block and post listing block, filled with sample content. Build it with the Carkeek Sample Content plugin (in `aashared/carkeek-sample-content`): Tools → Sample Pages, or `wp carkeek sample-pages build carkeek-blocks`. This also creates 6 sample posts so the listing blocks have something to show.
+
+To update the samples (e.g. after adding a block): build the page, edit it in the block editor using only the sample images, save, then run `wp carkeek sample-pages export carkeek-blocks` and commit the file.
+
+The Events Archive block isn't included because it only registers when The Events Calendar is active.
+
 ## Other notes
 Use with the GitHub Updater Plugin to install and update on sites. https://github.com/afragen/github-updater
 
