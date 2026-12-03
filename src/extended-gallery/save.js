@@ -89,13 +89,14 @@ function ExtendedGallerySave ({ attributes }) {
 
     return (
         <div { ...blockProps }>
-                {!hideTitle &&
+                {isLightbox && !hideTitle && title && (
                 <>
                     <RichText.Content
                         className={"ck-lightbox-title"}
                         tagName="a"
                         data-fancybox-trigger={`gallery-${galleryId}`}
                         href='javascript:;'
+						aria-label={`Open lightbox for ${title}`}
                         data-title={title}
                         value={title}
                     />
@@ -108,7 +109,7 @@ function ExtendedGallerySave ({ attributes }) {
                         />
                     )}
                 </>
-                }
+                )}
                 {showOverlay &&
                 <div className="ck-lightbox-overlay">
                     <InnerBlocks.Content />

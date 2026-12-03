@@ -22,6 +22,12 @@
 		border: 2px solid #ebebeb;
 		padding: 1rem;
 
+		.ck-custom-archive__preview {
+			font-size: 14px;
+			padding: 1rem;
+			font-style: italic;
+		}
+
 		& .wp-block-carkeek-blocks-custom-archive__list {
 			opacity: 0.8;
 		}

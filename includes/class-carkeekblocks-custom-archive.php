@@ -721,6 +721,7 @@ class CarkeekBlocks_CustomArchive {
 		);
 	}
 
+
 	/**
 	 * Render Custom Post Type Archive
 	 *
@@ -936,6 +937,7 @@ class CarkeekBlocks_CustomArchive {
 
 			)
 		) . ' style="' . esc_attr( $style ) . '">';
+
 
 		/** we only include headline and link if the whole block is hidden on empty */
 		$view_more_link      = '';
@@ -1367,6 +1369,7 @@ class CarkeekBlocks_CustomArchive {
 				'id'    => $block_id,
 			)
 		) . '">';
+
 
 		if ( $query->have_posts() ) {
 			$posts           .= $block_start;

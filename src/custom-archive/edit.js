@@ -41,6 +41,17 @@ function customArchiveEdit( props ) {
 
     const blockProps = useBlockProps();
 
+	const { postTypes } = props;
+
+	const selectedPostType = postTypes?.find(
+		( type ) => type.slug === postTypeSelected
+	);
+
+	const menuName = selectedPostType?.labels?.menu_name
+
+    ?? selectedPostType?.name
+    ?? postTypeSelected;
+
     if (!postTypeSelected) {
         const noPostMessage =__("Select a Post Type from the Block Settings");
         return (
@@ -76,6 +87,7 @@ function customArchiveEdit( props ) {
                         />
 					</ToolbarGroup>
             </BlockControls>
+			<div className="ck-custom-archive__preview">This is a preview of the {menuName} archive. <br />To update the items, go to <strong>{menuName}</strong> in the Admin Dashboard. To modify the layout use the block settings. </div>
 			<Disabled>
 			<ServerSideRender
                 block={name}
