@@ -52,6 +52,9 @@ class CarkeekBlocks_Block_Register {
 		add_action( 'init', array( $this, 'create_block_carkeek_blocks_block_init' ), 9999 );
 		add_action( 'enqueue_block_assets', array( $this, 'carkeek_blocks_enqueue_global_assets' ), 9999 );
 		add_action( 'enqueue_block_editor_assets', array( $this, 'carkeek_blocks_enqueue_block_editor_assets' ), 9999 );
+		add_filter( 'git_updater_skip_oauth_reminder', function( $skip, $provider ) {
+			return 'github' === $provider ? true : $skip;
+		}, 10, 2 );
 	}
 
 	/**

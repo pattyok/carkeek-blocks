@@ -33,6 +33,7 @@ $link_title = '<a
 class="ck-modal-item-name"
 id="title-' . esc_attr( $item_id ) . '"
 aria-controls="modal-name-' . esc_attr( $item_id ) . '"
+role="button"
 href="javascript:;">' . get_the_title() . '</a>';
 
 if ( true == $data->useHeadingTitle ) {
@@ -49,7 +50,7 @@ if ( true == $data->useHeadingTitle ) {
 		$image_style = isset( $data->imageOrientation ) ? 'layout-' . $data->imageOrientation : 'layout-landscape';
 
 		?>
-		<a href="javascript:;" class="ck-modal-item-image ck-custom-archive-image-link <?php echo esc_attr( $image_style ); ?>" aria-controls="modal-name-<?php echo esc_attr( $item_id ); ?>">
+		<a href="javascript:;" role="button" class="ck-modal-item-image ck-custom-archive-image-link <?php echo esc_attr( $image_style ); ?>" aria-controls="modal-name-<?php echo esc_attr( $item_id ); ?>">
 			<?php echo wp_kses_post( $image ); ?>
 		</a>
 	<?php } ?>

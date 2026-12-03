@@ -28,6 +28,7 @@ $link_title = '<a
 class="ck-modal-item-name"
 id="title-' . esc_attr( $item_id ) . '"
 data-toggle="modal"
+role="button"
 data-target="#dialog-' . esc_attr( $item_id ) . '"
 href="javascript:;">' . get_the_title() . '</a>';
 
